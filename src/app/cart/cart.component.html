@@ -1,0 +1,28 @@
+<div *ngIf="products" class="container mt-4">
+  <div class="table-responsive">
+    <table class="table table-hover table-striped align-middle">
+      <thead class="table-dark">
+        <tr>
+          <th colspan="2" class="text-center">Cart</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row" style="width: 150px;">Stock</th>
+          <td>{{ product.stock }}</td>
+        </tr>
+        <tr>
+          <th scope="row">Price</th>
+          <td>{{ product.price | currency:'PHP':'symbol':'1.0-0' }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="text-center mt-3">
+    <a class="btn btn-sm btn-outline-secondary" routerLink="">
+      Go Back
+    </a>
+  </div>
+</div>
+<router-outlet></router-outlet>
